@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: resume_submission_portal
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn resume_submission_portal.wsgi:application"

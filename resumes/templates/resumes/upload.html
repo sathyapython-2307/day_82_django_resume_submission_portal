@@ -1,0 +1,7 @@
+<h2>Upload Resume</h2>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Upload</button>
+</form>
+<a href="{% url 'resume_list' %}">View Resumes</a>

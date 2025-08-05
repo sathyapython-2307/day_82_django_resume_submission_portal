@@ -1,0 +1,1 @@
+web: gunicorn resume_submission_portal.wsgi:application

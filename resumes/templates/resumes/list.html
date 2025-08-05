@@ -1,0 +1,12 @@
+<h2>Submitted Resumes</h2>
+<ul>
+    {% for resume in resumes %}
+        <li>
+            {{ resume.name }} | {{ resume.email }} | {{ resume.position }} |
+            <a href="{{ resume.resume_file.url }}" target="_blank">View PDF</a>
+        </li>
+    {% empty %}
+        <li>No resumes submitted yet.</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'resume_upload' %}">Upload New</a>
